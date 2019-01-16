@@ -16,7 +16,7 @@ Measuring Resistors:
 3. Measure the actual resistance with the fluke and generic
 Measuring Capacitors:
 1. Determine the expected values by reading the capacitor code
-2. determine the actual capacitance using the fluke and dedicated capacitance meter
+2. Determine the actual capacitance using the fluke and dedicated capacitance meter
 D.C. Power Supply:
 1. Power on and observe setting and display
 2. Set output of V1 and V2 to 1.5V, 7V, and 12V
@@ -24,25 +24,24 @@ D.C. Power Supply:
 4. Measure the 5V output with the digital multimeter
 Function Generator and Oscilloscope:
 1. Connect the function generator to the proto board
-2. set function generator to 2kHz, sine wave of maximum amplitude
-3. measure the amplitude and frequency using:
-* "counting square"
-* moveable cursors
-* measurement features
-* generic
-* fluke
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+2. Set function generator to 2kHz, sine wave of maximum amplitude
+3. Measure the amplitude and frequency using:
+  * "counting square"
+  * moveable cursors
+  * measurement features
+  * generic
+  * fluke
 # Test Equipment
 * Global Specialties Model 1301A D.C. Power Supply
-* Fluke 87V digital multimeter
+* Fluke 87V Digital Multimeter
 * Tektronix TDS 2012 Oscilloscope
 * Global Specialties 2001A Function Generator
 * BK Precision 815 Dedicated Capacitance Meter
-* Auto Range MY-69 generic digital multimeter
+* Auto Range MY-69 Generic Digital Multimeter
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-What are your results?
-# Discussion
+I am now including an image as an example: 
+![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)# Discussion
+
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
