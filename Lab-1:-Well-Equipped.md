@@ -4,10 +4,10 @@
 # Summary
 The goal of this lab was to learn how to use several important pieces of electronic equipment.; My lab group completed the first objective on time and with little trouble. We read resistors and capacitors to find their expected values. Once we completed this we then measured the actual values using a fluke and generic digital multimeter. Then, we found a DC power supply and measured several voltages from channel one and two using the digital multimeter. Finally, we used a function generator and oscilloscope to measure the amplitude and frequency of the sine wave generated on the oscilloscope.; Our final outcome was that all of the instruments agreed with the expected measurements.
 # Materials
-4 resistors
-2 ceramic capacitors
-2 electrolytic capacitors
-several wires
+* 4 resistors
+* 2 ceramic capacitors
+* 2 electrolytic capacitors
+* several wires
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
