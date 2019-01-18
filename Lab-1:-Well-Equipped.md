@@ -39,9 +39,9 @@ Function Generator and Oscilloscope:
 * BK Precision 815 Dedicated Capacitance Meter
 * Auto Range MY-69 Generic Digital Multimeter
 # Test Procedures
-How did you test the system to get your results
+My group found our results by using the equipment listed above. We used the two different multimeters to determine frequencies, capacitance, and different power supply measurements. The oscilloscope and function generator were used to find the amplitude and frequency for a sine wave we generated.
 # Test Results
 I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)# Discussion
-
+![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+# Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
