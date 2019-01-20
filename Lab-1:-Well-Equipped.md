@@ -44,4 +44,4 @@ My group found our results by using the equipment listed above. We used the two 
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+The results of this lab concluded that the testing equipment is working properly. As a group we were able to learn about the testing equipment and how to properly measure resistance, capacitance, power, amplitude, and frequency. 
