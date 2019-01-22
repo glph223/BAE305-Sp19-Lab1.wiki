@@ -10,18 +10,22 @@ The goal of this lab was to learn how to use several important pieces of electro
 * several wires
 # Assembly Procedures
 Make an excel table to collect all of your measurements
+
 Measuring Resistors:
 1. Take the 4 resistors and read the color code on each resistor, then determine the expected resistance
 2. Determine the maximum and minimum based on the tolerance
 3. Measure the actual resistance with the fluke and generic
+
 Measuring Capacitors:
 1. Determine the expected values by reading the capacitor code
 2. Determine the actual capacitance using the fluke and dedicated capacitance meter
+
 D.C. Power Supply:
 1. Power on and observe setting and display
 2. Set output of V1 and V2 to 1.5V, 7V, and 12V
 3. Measure V1 and V2 at each of the pervious settings using the digital multimeter 
 4. Measure the 5V output with the digital multimeter
+
 Function Generator and Oscilloscope:
 1. Connect the function generator to the proto board
 2. Set function generator to 2kHz, sine wave of maximum amplitude
@@ -39,9 +43,9 @@ Function Generator and Oscilloscope:
 * BK Precision 815 Dedicated Capacitance Meter
 * Auto Range MY-69 Generic Digital Multimeter
 # Test Procedures
-My group found our results by using the equipment listed above. We used the two different multimeters to determine frequencies, capacitance, and different power supply measurements. The oscilloscope and function generator were used to find the amplitude and frequency for a sine wave we generated.
+My group found our results by using the equipment listed above. We used the two different multimeters to determine resistance, capacitance, and different power supply measurements. The oscilloscope and function generator were used to find the amplitude and frequency for a sine wave we generated.
 # Test Results
 ![](https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-18%20at%209.36.12%20AM.png)
-![](https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-20%20at%2012.54.43%20PM.png)
+<img src="https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-20%20at%2012.54.43%20PM.png" width="500" >
 # Discussion
 The results of this lab concluded that the testing equipment is working properly. As a group we were able to learn about the testing equipment and how to properly measure resistance, capacitance, power, amplitude, and frequency. 
