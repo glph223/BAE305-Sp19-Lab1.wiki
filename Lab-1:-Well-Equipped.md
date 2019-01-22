@@ -11,22 +11,22 @@ The goal of this lab was to learn how to use several important pieces of electro
 # Assembly Procedures
 Make an excel table to collect all of your measurements
 
-Measuring Resistors:
+**Measuring Resistors:**
 1. Take the 4 resistors and read the color code on each resistor, then determine the expected resistance
 2. Determine the maximum and minimum based on the tolerance
 3. Measure the actual resistance with the fluke and generic
 
-Measuring Capacitors:
+**Measuring Capacitors:**
 1. Determine the expected values by reading the capacitor code
 2. Determine the actual capacitance using the fluke and dedicated capacitance meter
 
-D.C. Power Supply:
+**D.C. Power Supply:**
 1. Power on and observe setting and display
 2. Set output of V1 and V2 to 1.5V, 7V, and 12V
 3. Measure V1 and V2 at each of the pervious settings using the digital multimeter 
 4. Measure the 5V output with the digital multimeter
 
-Function Generator and Oscilloscope:
+**Function Generator and Oscilloscope:**
 1. Connect the function generator to the proto board
 2. Set function generator to 2kHz, sine wave of maximum amplitude
 3. Measure the amplitude and frequency using:
