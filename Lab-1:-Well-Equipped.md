@@ -41,7 +41,6 @@ Function Generator and Oscilloscope:
 # Test Procedures
 My group found our results by using the equipment listed above. We used the two different multimeters to determine frequencies, capacitance, and different power supply measurements. The oscilloscope and function generator were used to find the amplitude and frequency for a sine wave we generated.
 # Test Results
-I am now including an image as an example: 
-![](images//Users/gretaphillips/Desktop/Screen Shot2019-01-18at9.36.12AM.png)
+![](https://raw.githubusercontent.com/glph223/BAE305-Sp19-Lab1/master/Screen%20Shot%202019-01-18%20at%209.36.12%20AM.png)
 # Discussion
 The results of this lab concluded that the testing equipment is working properly. As a group we were able to learn about the testing equipment and how to properly measure resistance, capacitance, power, amplitude, and frequency. 
