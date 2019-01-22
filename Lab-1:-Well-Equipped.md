@@ -43,6 +43,6 @@ My group found our results by using the equipment listed above. We used the two 
 # Test Results
 I am now including an image as an example: 
 ![]/Users/gretaphillips/Desktop/Screen Shot 2019-01-18 at 9.36.12 AM.png
-![]/Users/gretaphillips/Desktop/Screen Shot 2019-01-20 at 12.54.43 PM.png
+
 # Discussion
 The results of this lab concluded that the testing equipment is working properly. As a group we were able to learn about the testing equipment and how to properly measure resistance, capacitance, power, amplitude, and frequency. 
